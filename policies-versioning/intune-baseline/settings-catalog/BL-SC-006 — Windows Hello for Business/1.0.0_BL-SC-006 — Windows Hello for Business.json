@@ -1,8 +1,8 @@
 {
     "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/configurationPolicies(assignments(),settings())/$entity",
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationPolicy",
-    "@odata.id": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')",
-    "@odata.editLink": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')",
+    "@odata.id": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')",
+    "@odata.editLink": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')",
     "createdDateTime@odata.type": "#DateTimeOffset",
     "createdDateTime": "2026-05-08T17:53:44.2483446Z",
     "creationSource": null,
@@ -20,7 +20,7 @@
     "settingCount": 3,
     "technologies@odata.type": "#microsoft.graph.deviceManagementConfigurationTechnologies",
     "technologies": "mdm",
-    "id": "e0e6ad59-7509-448e-b1b6-509121cd78e5",
+    "id": "a890ab1e-8008-46fc-8159-e3f01cf5820f",
     "templateReference": {
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationPolicyTemplateReference",
         "templateId": "",
@@ -39,8 +39,8 @@
     "settings": [
         {
             "@odata.type": "#microsoft.graph.deviceManagementConfigurationSetting",
-            "@odata.id": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')/settings('0')",
-            "@odata.editLink": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')/settings('0')",
+            "@odata.id": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')/settings('0')",
+            "@odata.editLink": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')/settings('0')",
             "id": "0",
             "settingInstance": {
                 "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
@@ -60,8 +60,8 @@
         },
         {
             "@odata.type": "#microsoft.graph.deviceManagementConfigurationSetting",
-            "@odata.id": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')/settings('1')",
-            "@odata.editLink": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')/settings('1')",
+            "@odata.id": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')/settings('1')",
+            "@odata.editLink": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')/settings('1')",
             "id": "1",
             "settingInstance": {
                 "@odata.type": "#microsoft.graph.deviceManagementConfigurationGroupSettingCollectionInstance",
@@ -108,8 +108,8 @@
         },
         {
             "@odata.type": "#microsoft.graph.deviceManagementConfigurationSetting",
-            "@odata.id": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')/settings('2')",
-            "@odata.editLink": "deviceManagement/configurationPolicies('e0e6ad59-7509-448e-b1b6-509121cd78e5')/settings('2')",
+            "@odata.id": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')/settings('2')",
+            "@odata.editLink": "deviceManagement/configurationPolicies('a890ab1e-8008-46fc-8159-e3f01cf5820f')/settings('2')",
             "id": "2",
             "settingInstance": {
                 "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",

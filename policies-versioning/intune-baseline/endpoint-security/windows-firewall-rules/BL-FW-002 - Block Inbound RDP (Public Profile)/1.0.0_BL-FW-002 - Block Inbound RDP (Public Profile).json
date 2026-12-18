@@ -1,8 +1,8 @@
 {
     "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/configurationPolicies(assignments(),settings())/$entity",
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationPolicy",
-    "@odata.id": "deviceManagement/configurationPolicies('5d1f7f25-f85b-4f6d-ac81-2b4603002123')",
-    "@odata.editLink": "deviceManagement/configurationPolicies('5d1f7f25-f85b-4f6d-ac81-2b4603002123')",
+    "@odata.id": "deviceManagement/configurationPolicies('a12b579e-586d-4e82-94c8-73da66428a7a')",
+    "@odata.editLink": "deviceManagement/configurationPolicies('a12b579e-586d-4e82-94c8-73da66428a7a')",
     "createdDateTime@odata.type": "#DateTimeOffset",
     "createdDateTime": "2026-05-09T03:25:19.8705956Z",
     "creationSource": null,
@@ -20,7 +20,7 @@
     "settingCount": 1,
     "technologies@odata.type": "#microsoft.graph.deviceManagementConfigurationTechnologies",
     "technologies": "mdm,microsoftSense",
-    "id": "5d1f7f25-f85b-4f6d-ac81-2b4603002123",
+    "id": "a12b579e-586d-4e82-94c8-73da66428a7a",
     "templateReference": {
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationPolicyTemplateReference",
         "templateId": "19c8aa67-f286-4861-9aa0-f23541d31680_1",
@@ -39,8 +39,8 @@
     "settings": [
         {
             "@odata.type": "#microsoft.graph.deviceManagementConfigurationSetting",
-            "@odata.id": "deviceManagement/configurationPolicies('5d1f7f25-f85b-4f6d-ac81-2b4603002123')/settings('0')",
-            "@odata.editLink": "deviceManagement/configurationPolicies('5d1f7f25-f85b-4f6d-ac81-2b4603002123')/settings('0')",
+            "@odata.id": "deviceManagement/configurationPolicies('a12b579e-586d-4e82-94c8-73da66428a7a')/settings('0')",
+            "@odata.editLink": "deviceManagement/configurationPolicies('a12b579e-586d-4e82-94c8-73da66428a7a')/settings('0')",
             "id": "0",
             "settingInstance": {
                 "@odata.type": "#microsoft.graph.deviceManagementConfigurationGroupSettingCollectionInstance",
@@ -65,7 +65,7 @@
                                 "simpleSettingValue": {
                                     "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
                                     "settingValueTemplateReference": null,
-                                    "value": "CE — Block inbound RDP public"
+                                    "value": "BL — Block inbound RDP public"
                                 }
                             },
                             {

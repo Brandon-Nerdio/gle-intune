@@ -1,13 +1,13 @@
 {
     "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/deviceCompliancePolicies(assignments(),scheduledActionsForRule(scheduledActionConfigurations()))/$entity",
     "@odata.type": "#microsoft.graph.windows10CompliancePolicy",
-    "@odata.id": "deviceManagement/deviceCompliancePolicies('4d992181-ece0-40c4-ab57-e0d55f5bf15d')",
-    "@odata.editLink": "deviceManagement/deviceCompliancePolicies('4d992181-ece0-40c4-ab57-e0d55f5bf15d')/microsoft.graph.windows10CompliancePolicy",
+    "@odata.id": "deviceManagement/deviceCompliancePolicies('081e0e73-e511-4677-9220-50b4e757a57a')",
+    "@odata.editLink": "deviceManagement/deviceCompliancePolicies('081e0e73-e511-4677-9220-50b4e757a57a')/microsoft.graph.windows10CompliancePolicy",
     "roleScopeTagIds@odata.type": "#Collection(String)",
     "roleScopeTagIds": [
         "0"
     ],
-    "id": "4d992181-ece0-40c4-ab57-e0d55f5bf15d",
+    "id": "081e0e73-e511-4677-9220-50b4e757a57a",
     "createdDateTime@odata.type": "#DateTimeOffset",
     "createdDateTime": "2026-05-16T00:04:45.6577258Z",
     "description": "unsupported software must be removed\n\nCurrently set to 25h2\n\nMinimum OS version: latest supported Windows 11 build minus 1 (e.g., if 24H2 is current, set 23H2 or 24H2); macOS minimum: current supported minus 1 (e.g., macOS 14). Set \"Mark non-compliant after grace period of 7 days\".",

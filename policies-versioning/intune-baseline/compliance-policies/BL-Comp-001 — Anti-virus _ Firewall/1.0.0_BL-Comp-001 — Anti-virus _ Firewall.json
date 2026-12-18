@@ -1,13 +1,13 @@
 {
     "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/deviceCompliancePolicies(assignments(),scheduledActionsForRule(scheduledActionConfigurations()))/$entity",
     "@odata.type": "#microsoft.graph.windows10CompliancePolicy",
-    "@odata.id": "deviceManagement/deviceCompliancePolicies('a6d19d8b-fa37-4dd5-84c6-31d968a95894')",
-    "@odata.editLink": "deviceManagement/deviceCompliancePolicies('a6d19d8b-fa37-4dd5-84c6-31d968a95894')/microsoft.graph.windows10CompliancePolicy",
+    "@odata.id": "deviceManagement/deviceCompliancePolicies('43d257d1-f41a-49fb-98dc-797b7298c45f')",
+    "@odata.editLink": "deviceManagement/deviceCompliancePolicies('43d257d1-f41a-49fb-98dc-797b7298c45f')/microsoft.graph.windows10CompliancePolicy",
     "roleScopeTagIds@odata.type": "#Collection(String)",
     "roleScopeTagIds": [
         "0"
     ],
-    "id": "a6d19d8b-fa37-4dd5-84c6-31d968a95894",
+    "id": "43d257d1-f41a-49fb-98dc-797b7298c45f",
     "createdDateTime@odata.type": "#DateTimeOffset",
     "createdDateTime": "2026-05-18T20:47:53.901822Z",
     "description": null,

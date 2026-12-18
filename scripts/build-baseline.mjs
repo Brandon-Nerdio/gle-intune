@@ -282,4 +282,17 @@ Policy display names use the \`BL-\` prefix.
 	"utf8",
 );
 
+// Final pass: catch any stray "CE" tokens in values the field-level scrub did not reach.
+(function finalPass(d) {
+	for (const e of readdirSync(d, { withFileTypes: true })) {
+		const f = path.join(d, e.name);
+		if (e.isDirectory()) finalPass(f);
+		else if (f.endsWith(".json")) {
+			const t = readFileSync(f, "utf8");
+			const u = t.replace(/\bCE\b(?=\s*[^\w\s]?\s*[A-Z])/g, PREFIX);
+			if (u !== t) writeFileSync(f, u, "utf8");
+		}
+	}
+})(destRoot);
+
 console.log(`\nCopied ${copied} policies into ${path.relative(root, destRoot)}`);

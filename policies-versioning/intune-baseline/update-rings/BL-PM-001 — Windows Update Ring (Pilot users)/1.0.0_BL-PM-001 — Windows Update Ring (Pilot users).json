@@ -1,9 +1,9 @@
 {
     "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/deviceConfigurations(assignments())/$entity",
     "@odata.type": "#microsoft.graph.windowsUpdateForBusinessConfiguration",
-    "@odata.id": "deviceManagement/deviceConfigurations('f1ecd474-e9e7-4472-90c9-1a11d0ae4f35')",
-    "@odata.editLink": "deviceManagement/deviceConfigurations('f1ecd474-e9e7-4472-90c9-1a11d0ae4f35')/microsoft.graph.windowsUpdateForBusinessConfiguration",
-    "id": "f1ecd474-e9e7-4472-90c9-1a11d0ae4f35",
+    "@odata.id": "deviceManagement/deviceConfigurations('e7bf79de-f2f2-4e1e-89c6-a6b0ff31e255')",
+    "@odata.editLink": "deviceManagement/deviceConfigurations('e7bf79de-f2f2-4e1e-89c6-a6b0ff31e255')/microsoft.graph.windowsUpdateForBusinessConfiguration",
+    "id": "e7bf79de-f2f2-4e1e-89c6-a6b0ff31e255",
     "lastModifiedDateTime@odata.type": "#DateTimeOffset",
     "lastModifiedDateTime": "2026-05-18T21:40:35.9625248Z",
     "roleScopeTagIds@odata.type": "#Collection(String)",
