@@ -1,0 +1,10 @@
+{
+    "tags": [
+        "intune-baseline",
+        "baseline",
+        "conditional-access",
+        "uac",
+        "report-only-ca"
+    ],
+    "description": "Report-only variant of 'BL-UAC-CA-001 - Block logins outside home countries'. Evaluates and logs matching sign-ins without enforcing access controls. Validate its results before deploying the enforced counterpart."
+}

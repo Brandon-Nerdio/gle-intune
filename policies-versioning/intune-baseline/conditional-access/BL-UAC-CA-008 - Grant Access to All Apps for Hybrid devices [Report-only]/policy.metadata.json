@@ -1,0 +1,10 @@
+{
+    "tags": [
+        "intune-baseline",
+        "baseline",
+        "conditional-access",
+        "uac",
+        "report-only-ca"
+    ],
+    "description": "Report-only variant of 'BL-UAC-CA-008 - Grant Access to All Apps for Hybrid devices'. Evaluates and logs matching sign-ins without enforcing access controls. Validate its results before deploying the enforced counterpart."
+}

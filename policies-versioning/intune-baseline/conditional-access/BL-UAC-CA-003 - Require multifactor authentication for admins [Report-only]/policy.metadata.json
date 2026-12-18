@@ -1,0 +1,10 @@
+{
+    "tags": [
+        "intune-baseline",
+        "baseline",
+        "conditional-access",
+        "uac",
+        "report-only-ca"
+    ],
+    "description": "Report-only variant of 'BL-UAC-CA-003 - Require multifactor authentication for admins'. Evaluates and logs matching sign-ins without enforcing access controls. Validate its results before deploying the enforced counterpart."
+}
