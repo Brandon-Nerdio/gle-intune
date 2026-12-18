@@ -1,0 +1,10 @@
+{
+    "tags": [
+        "intune-baseline",
+        "baseline",
+        "conditional-access",
+        "uac",
+        "enforced-ca"
+    ],
+    "description": "Enforced variant of 'BL-UAC-CA-006 - Block Non Compliant Devices'. Applies its access controls when conditions match and can block or challenge sign-ins. Deploy only after validating the report-only counterpart."
+}
